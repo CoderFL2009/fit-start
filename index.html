@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FitStart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>FitStart</h1>
+    <p>A simple workout planner</p>
+</header>
+
+<div class="container">
+    <div id="home">
+        <h2>Choose Your Workouts</h2>
+        <p>Enter 5 body parts that you want to work out.</p>
+
+        <div class="inputs">
+            <input type="text" id="part1" placeholder="Body part 1">
+            <input type="text" id="part2" placeholder="Body part 2">
+            <input type="text" id="part3" placeholder="Body part 3">
+            <input type="text" id="part4" placeholder="Body part 4">
+            <input type="text" id="part5" placeholder="Body part 5">
+        </div>
+
+        <button onclick="createWorkouts()">Create Workouts</button>
+        <p id="error"></p>
+        <div id="bodyParts"></div>
+    </div>
+
+    <div id="workout" class="hidden">
+        <button onclick="goBack()">← Back</button>
+        <h2 id="title"></h2>
+        <p id="description"></p>
+
+        <div class="info">
+            <p><b>Time:</b> 25 minutes</p>
+            <p><b>Level:</b> Beginner</p>
+            <p><b>Exercises:</b> 4</p>
+        </div>
+
+        <h2>Workout Plan</h2>
+        <div id="exercises"></div>
+    </div>
+</div>
+
+<footer>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

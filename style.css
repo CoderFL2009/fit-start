@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    color: #222;
+}
+header {
+    background-color: #172033;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+header p {
+    color: #cbd5e1;
+}
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 50px auto;
+    text-align: center;
+    min-height: 550px;
+}
+h2 {
+    font-size: 30px;
+}
+.container p {
+    color: #666;
+}
+.inputs {
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    gap: 10px;
+}
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+button:hover {
+    background-color: #1d4ed8;
+}
+#error {
+    color: red;
+}
+#bodyParts {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+.body-part {
+    background-color: white;
+    padding: 20px;
+    width: 130px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+}
+.body-part h3 {
+    margin-top: 0;
+}
+.info {
+    background-color: white;
+    padding: 15px;
+    margin: 25px 0;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    box-shadow: 0 3px 10px #ddd;
+}
+.exercise {
+    background-color: white;
+    text-align: left;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+}
+.exercise h3 {
+    color: #2563eb;
+}
+.exercise p {
+    color: #555;
+    line-height: 1.5;
+}
+.hidden {
+    display: none;
+}
+footer {
+    text-align: center;
+    color: #777;
+    padding: 25px;
+}
+@media (max-width: 600px) {
+    .inputs {
+        width: 90%;
+    }
+    .info {
+        flex-direction: column;
+    }
+}
